@@ -75,6 +75,7 @@ Step 5 – Gmail Integration
 The Gmail node generates and sends a personalized confirmation email to the submitted email address.
 
 ### Data Mapping
+```
 
 Form Field                 Google Sheets Column 
 
@@ -86,9 +87,10 @@ Job Title                      Job Title
 Company Name                  Company Name 
 Company Size                  Company Size 
 Requirements                  Requirements 
+```
 
 ## 5. Technologies Used
-
+```
 Technology                     Purpose 
 
 n8n                          Workflow automation and orchestration 
@@ -99,7 +101,7 @@ Gmail API                    Automated email notifications
 Google Cloud OAuth 2.0       Authentication and authorization 
 ngrok                        Public webhook access during local development 
 JSON                         Data exchange and workflow configuration 
-
+```
 ## 6. Installation & Setup
 
 ### Prerequisites
